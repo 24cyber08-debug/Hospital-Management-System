@@ -1,0 +1,10 @@
+/Users/deepakchoudhary/Documents/java practical/HospitalManagementSystem/src/main/java/com/hospital/HospitalApplication.java
+/Users/deepakchoudhary/Documents/java practical/HospitalManagementSystem/src/main/java/com/hospital/model/Room.java
+/Users/deepakchoudhary/Documents/java practical/HospitalManagementSystem/src/main/java/com/hospital/util/DBConnection.java
+/Users/deepakchoudhary/Documents/java practical/HospitalManagementSystem/src/main/java/com/hospital/model/Ward.java
+/Users/deepakchoudhary/Documents/java practical/HospitalManagementSystem/src/main/java/com/hospital/model/Patient.java
+/Users/deepakchoudhary/Documents/java practical/HospitalManagementSystem/src/main/java/com/hospital/service/PatientService.java
+/Users/deepakchoudhary/Documents/java practical/HospitalManagementSystem/src/main/java/com/hospital/model/Department.java
+/Users/deepakchoudhary/Documents/java practical/HospitalManagementSystem/src/main/java/com/hospital/model/Doctor.java
+/Users/deepakchoudhary/Documents/java practical/HospitalManagementSystem/src/main/java/com/hospital/dao/PatientDAO.java
+/Users/deepakchoudhary/Documents/java practical/HospitalManagementSystem/src/main/java/com/hospital/controller/PatientController.java
